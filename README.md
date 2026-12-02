@@ -24,3 +24,7 @@ No download URL, package name, install command or compatibility claim is adverti
 ## License
 
 Proposed MIT license: see [LICENSE.proposed](LICENSE.proposed). Adoption and publication require the repository owner's decision.
+
+## Translation contribution checks
+
+See [contribution workflow](docs/CONTRIBUTIONS.md) and [دليل المساهمة](docs/CONTRIBUTIONS.ar.md). Offline lint is not runtime approval.
