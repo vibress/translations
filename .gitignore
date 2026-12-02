@@ -1,0 +1,11 @@
+# Local state and secrets
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+__pycache__/
+.DS_Store
+*.log
+*.pem
+*.key
