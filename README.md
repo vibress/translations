@@ -12,7 +12,7 @@ Read the [scope and entry gates](docs/SCOPE.md).
 
 - [Core](https://github.com/vibress/vibress) — authoritative implementation and release assets.
 - [Core releases](https://github.com/vibress/vibress/releases) — select an explicitly supported version.
-- [Core self-hosting](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md)
+- [Core self-hosting](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md)
 - [Security reporting](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
 No download URL, package name, install command or compatibility claim is advertised as available until the corresponding artifact has been authorized and verified. This repository foundation does not authorize publication.
